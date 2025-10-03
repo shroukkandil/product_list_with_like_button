@@ -1,0 +1,9 @@
+<h2>Product List</h2>
+<div *ngFor="let product of products">
+  <!-- Parent → Child: send product -->
+  <app-product-card 
+    [product]="product"
+    (likeEvent)="onLiked($event)">
+  </app-product-card>
+</div>
+
